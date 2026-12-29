@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="Banner.png" width="100%" alt="Cybersecurity and Artificial Intelligence">
+</div>
+
+<div align="center">
 
 # ABDELGHANI YOUNIS
 
